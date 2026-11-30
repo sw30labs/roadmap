@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="960" viewBox="0 0 1800 960">
+<title>Idea-capture loop</title>
+<desc>Commute conversation, idea, capture, priority, research, open source, contribution, and back around.</desc>
+<rect width="1800" height="960" fill="#0c1320"/>
+<ellipse cx="900.0" cy="556.0" rx="524.0" ry="216.0" fill="none" stroke="#4a5c75" stroke-width="4"/>
+<polygon points="914.2,340.1 892.0,350.4 892.3,329.3" fill="#65d8ef"/>
+<polygon points="1355.3,449.1 1331.3,444.7 1343.6,427.6" fill="#f5c777"/>
+<polygon points="1386.7,636.0 1394.4,612.9 1409.6,627.6" fill="#d3a4ff"/>
+<polygon points="1083.4,758.3 1103.6,744.5 1106.8,765.4" fill="#65d8ef"/>
+<polygon points="630.6,741.3 654.5,736.3 649.4,756.8" fill="#f5c777"/>
+<polygon points="377.3,570.9 391.3,590.9 370.5,594.4" fill="#d3a4ff"/>
+<polygon points="521.8,406.5 505.7,424.9 497.4,405.5" fill="#65d8ef"/>
+<rect x="435.6" y="349.4" width="381.0" height="45.0" rx="22.5" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="465.6" cy="371.9" r="8" fill="#65d8ef"/>
+<text x="487.6" y="371.9" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="307.0" lengthAdjust="spacingAndGlyphs">Commute conversation</text>
+<rect x="928.0" y="326.9" width="301.0" height="52.0" rx="26.0" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="958.0" cy="352.9" r="8" fill="#f5c777"/>
+<text x="980.0" y="352.9" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="227.0" lengthAdjust="spacingAndGlyphs">Idea / hypothesis</text>
+<rect x="1264.5" y="461.4" width="264.0" height="51.0" rx="25.5" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="1294.5" cy="486.9" r="8" fill="#d3a4ff"/>
+<text x="1316.5" y="486.9" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="190.0" lengthAdjust="spacingAndGlyphs">Captured here</text>
+<rect x="1236.6" y="650.4" width="208.0" height="45.0" rx="22.5" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="1266.6" cy="672.9" r="8" fill="#65d8ef"/>
+<text x="1288.6" y="672.9" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="134.0" lengthAdjust="spacingAndGlyphs">Prioritized</text>
+<rect x="837.4" y="748.4" width="231.0" height="45.0" rx="22.5" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="867.4" cy="770.9" r="8" fill="#f5c777"/>
+<text x="889.4" y="770.9" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="157.0" lengthAdjust="spacingAndGlyphs">Researched</text>
+<rect x="392.4" y="681.5" width="266.0" height="51.0" rx="25.5" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="422.4" cy="707.0" r="8" fill="#d3a4ff"/>
+<text x="444.4" y="707.0" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="192.0" lengthAdjust="spacingAndGlyphs">Open-sourced</text>
+<rect x="182.0" y="504.0" width="396.0" height="51.0" rx="25.5" fill="#152235" stroke="#4a5c75" stroke-width="2"/>
+<circle cx="212.0" cy="529.5" r="8" fill="#65d8ef"/>
+<text x="234.0" y="529.5" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" dominant-baseline="central" textLength="322.0" lengthAdjust="spacingAndGlyphs">Contributed to by others</text>
+<text x="72" y="92" fill="#e2eaf4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="600">Idea-capture loop</text>
+<text x="72" y="148" fill="#b4c2d5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28">Slow orbit · conversation to contribution, and back around</text>
+<text x="72" y="916" fill="#b4c2d5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="26">The insight is the artifact</text>
+</svg>
